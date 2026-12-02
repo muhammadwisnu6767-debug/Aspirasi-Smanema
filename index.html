@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1e4fd8">
+<title>Aspirasi SMAN 1 Mayong</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--text:#14213d;--muted:#5b6785;--primary:#1e4fd8;--primary2:#4c7bff;--line:#e3e8f4;--chip:#eaf0ff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--card:#171f36;--text:#eef2ff;--muted:#9aa7c7;--primary:#6b93ff;--primary2:#3b63e0;--line:#27314f;--chip:#212c4d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1424;--card:#171f36;--text:#eef2ff;--muted:#9aa7c7;--primary:#6b93ff;--primary2:#3b63e0;--line:#27314f;--chip:#212c4d;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;justify-content:center}
+.app{width:100%;max-width:480px;height:100%;display:flex;flex-direction:column;background:var(--bg)}
+main{flex:1;overflow-y:auto;padding:16px 16px 24px}
+.hero{background:linear-gradient(135deg,var(--primary2),#1236a0);color:#fff;border-radius:22px;padding:22px 20px;margin-bottom:16px}
+.hero h1{font-size:22px;line-height:1.25;margin:10px 0 6px}
+.hero p{font-size:14px;opacity:.92;line-height:1.5}
+.badge{display:inline-block;background:rgba(255,255,255,.2);border-radius:99px;padding:4px 12px;font-size:12px}
+.btn{display:block;text-align:center;text-decoration:none;background:#fff;color:#1236a0;font-weight:700;border-radius:14px;padding:14px;margin-top:16px;font-size:15px}
+.btn.solid{background:var(--primary2);color:#fff}
+h2{font-size:16px;margin:20px 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;text-decoration:none;color:var(--text)}
+.cat span{font-size:24px;display:block;margin-bottom:6px}
+.cat b{font-size:14px}.cat small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;font-size:14px;line-height:1.55}
+.card ol,.card ul{padding-left:20px}.card li{margin:6px 0}
+.muted{color:var(--muted)}
+nav{display:flex;border-top:1px solid var(--line);background:var(--card)}
+nav button{flex:1;background:none;border:0;padding:10px 0 12px;color:var(--muted);font-size:12px;cursor:pointer}
+nav button .i{display:block;font-size:20px}
+nav button.on{color:var(--primary);font-weight:700}
+.tab{display:none}.tab.on{display:block}
+</style>
+</head>
+<body>
+<div class="app">
+<main>
+<section class="tab on" id="t-home">
+<div class="hero">
+<span class="badge">Ruang Aspirasi OSIS</span>
+<h1>Aspirasi SMA Negeri 1 Mayong</h1>
+<p>Sampaikan ide, masukan, atau harapanmu untuk sekolah. Setiap suara berarti bagi kami.</p>
+<a class="btn" href="https://form.jotform.com/263314309005043" target="_blank" rel="noopener">Kirim Aspirasi</a>
+</div>
+<h2>Pilih kategori</h2>
+<div class="grid">
+<a class="cat" href="https://form.jotform.com/263314309005043" target="_blank" rel="noopener"><span>🏫</span><b>Fasilitas</b><small>Ruang, sarana, alat</small></a>
+<a class="cat" href="https://form.jotform.com/263314309005043" target="_blank" rel="noopener"><span>📚</span><b>Pembelajaran</b><small>Metode &amp; materi</small></a>
+<a class="cat" href="https://form.jotform.com/263314309005043" target="_blank" rel="noopener"><span>🎉</span><b>Kegiatan</b><small>Acara &amp; ekskul</small></a>
+<a class="cat" href="https://form.jotform.com/263314309005043" target="_blank" rel="noopener"><span>🤝</span><b>Kesejahteraan</b><small>Kenyamanan siswa</small></a>
+<a class="cat" href="https://form.jotform.com/263314309005043" target="_blank" rel="noopener"><span>🌿</span><b>Lingkungan</b><small>Kebersihan &amp; asri</small></a>
+<a class="cat" href="https://form.jotform.com/263314309005043" target="_blank" rel="noopener"><span>💡</span><b>Lainnya</b><small>Hal lain</small></a>
+</div>
+</section>
+
+<section class="tab" id="t-guide">
+<h2 style="margin-top:4px">Cara menyampaikan aspirasi</h2>
+<div class="card"><ol>
+<li>Ketuk <b>Kirim Aspirasi</b> di beranda.</li>
+<li>Isi nama dan kelas (boleh dikosongkan).</li>
+<li>Pilih kategori yang sesuai.</li>
+<li>Tulis aspirasimu dengan jelas, lalu kirim.</li>
+</ol></div>
+<h2>Tips agar aspirasi efektif</h2>
+<div class="card"><ul>
+<li>Jelaskan masalah atau ide secara spesifik.</li>
+<li>Sertakan lokasi atau waktu jika perlu.</li>
+<li>Gunakan bahasa yang sopan dan membangun.</li>
+<li>Tawarkan solusi jika ada.</li>
+</ul></div>
+<a class="btn solid" href="https://form.jotform.com/263314309005043" target="_blank" rel="noopener">Tulis Aspirasi Sekarang</a>
+</section>
+
+<section class="tab" id="t-about">
+<h2 style="margin-top:4px">Tentang</h2>
+<div class="card">Aplikasi ini adalah ruang aspirasi OSIS SMA Negeri 1 Mayong. Setiap masukan dari siswa dibaca dan dijadikan bahan perbaikan sekolah.</div>
+<div class="card"><b>Pasang di layar utama</b><p class="muted" style="margin-top:6px">Android (Chrome): menu ⋮ → Tambahkan ke layar utama.<br>iPhone (Safari): Bagikan → Tambah ke Layar Utama.</p></div>
+</section>
+</main>
+<nav>
+<button class="on" data-t="home"><span class="i">🏠</span>Beranda</button>
+<button data-t="guide"><span class="i">📝</span>Panduan</button>
+<button data-t="about"><span class="i">ℹ️</span>Tentang</button>
+</nav>
+</div>
+<script>
+document.querySelectorAll('nav button').forEach(function(b){
+b.addEventListener('click',function(){
+document.querySelectorAll('nav button').forEach(function(x){x.classList.remove('on')});
+document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+b.classList.add('on');
+document.getElementById('t-'+b.dataset.t).classList.add('on');
+document.querySelector('main').scrollTop=0;
+});
+});
+</script>
+</body>
+                    </html>
